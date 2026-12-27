@@ -1,0 +1,27 @@
+{
+  "item": {
+    "id": "com.nailong.foresttrial",
+    "restype": "quick_app",
+    "name": "奶龙森林试炼",
+    "description": "腕上竞技场生存游戏：摇杆移动、自动瞄准射击、翻滚闪避与能量冲击波，每波三选一强化，5波挑战古树王Boss。3种武器、元素强化、精灵伙伴与皮肤解锁，完全离线。",
+    "preview": [
+      "preview.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.3.1",
+      "file_name": "nailong-forest-trial-v1.3.1.rpk"
+    }
+  },
+  "ext": {}
+}
